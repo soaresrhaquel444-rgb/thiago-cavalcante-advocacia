@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thiago Cavalcante | Advocacia Criminal em Maceió/AL</title>
+<meta name="description" content="Thiago Duarte Cavalcante, OAB/AL 17.871, advogado criminalista em Maceió/AL, atuação em todo o Brasil. Habeas corpus, prisões, Tribunal do Júri e recursos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--dark:#081827;--dark2:#0e2438;--gold:#d2a94e;--gold2:#e8c87a;--cream:#f3f1ea;--paper:#fbfaf6;--ink:#16232f;--muted:#5a6a78;--bordo:#2e5a88;--wa:#25d366}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip;max-width:100%;scroll-behavior:smooth}
+body{font-family:Manrope,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+img,svg{max-width:100%}
+a{color:inherit}
+.wrap{width:min(1120px,92%);margin:0 auto}
+header{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(8,24,39,.94);color:var(--cream);backdrop-filter:blur(8px)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0;min-width:0}
+.brand{font-family:Fraunces,serif;font-size:1.15rem;font-weight:600;letter-spacing:.02em;white-space:nowrap}
+.brand small{display:block;font-family:Manrope,sans-serif;font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold2);font-weight:700}
+.menu{display:flex;gap:22px;font-size:.9rem;font-weight:600}
+.menu a{text-decoration:none;opacity:.9}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--gold);color:#081827;font-weight:800;text-decoration:none;padding:13px 22px;border-radius:999px;border:0;cursor:pointer;font-size:.95rem;white-space:nowrap}
+.btn:hover{background:var(--gold2)}
+.btn-wa{background:var(--wa);color:#06351a}
+.hero{background:radial-gradient(900px 500px at 80% -10%,#1d3d5c 0%,transparent 60%),linear-gradient(160deg,var(--dark2),var(--dark));color:var(--cream);min-height:82svh;display:flex;align-items:center;text-align:center;padding:130px 0 90px;position:relative}
+.hero .kicker{letter-spacing:.24em;text-transform:uppercase;font-size:.72rem;font-weight:800;color:var(--gold2)}
+.hero h1{font-family:Fraunces,serif;font-size:clamp(2.3rem,7vw,4.2rem);line-height:1.08;font-weight:600;margin:18px auto;max-width:14ch}
+.hero h1 em{color:var(--gold2);font-style:normal}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:26px auto 30px;max-width:640px}
+.chips span{border:1px solid rgba(232,200,122,.45);color:var(--cream);padding:7px 14px;border-radius:999px;font-size:.82rem;font-weight:600}
+.curve{display:block;width:100%;height:56px;margin-bottom:-1px}
+section{padding:76px 0}
+.light{background:var(--cream)}
+.dark-sec{background:var(--dark);color:var(--cream)}
+h2{font-family:Fraunces,serif;font-size:clamp(1.8rem,4.5vw,2.6rem);line-height:1.15;font-weight:600;margin-bottom:14px}
+.lead{color:var(--muted);max-width:62ch;margin-bottom:36px}
+.dark-sec .lead{color:#b9c6d4}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{background:var(--paper);border-radius:18px;padding:26px;min-width:0}
+.card .num{font-family:Fraunces,serif;color:var(--bordo);font-size:1rem;font-weight:700;letter-spacing:.1em}
+.card h3{font-family:Fraunces,serif;font-size:1.3rem;margin:8px 0;color:var(--ink)}
+.card p{color:var(--muted);font-size:.94rem}
+.card ul{margin:12px 0 16px 18px;color:var(--muted);font-size:.9rem}
+.card a{color:var(--bordo);font-weight:800;text-decoration:none;font-size:.9rem}
+.situ{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.situ .card{background:var(--dark2);color:var(--cream)}
+.situ .card h3{color:var(--gold2)}
+.situ .card p{color:#c3d0dd}
+.sobre{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:44px;align-items:center}
+.foto{border-radius:20px;overflow:hidden;background:var(--dark)}
+.foto img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover}
+.foto figcaption{color:var(--cream);padding:14px 18px;font-size:.9rem}
+.foto figcaption b{font-family:Fraunces,serif;font-size:1.05rem}
+.sobre p{text-align:justify;color:var(--muted);margin-bottom:14px}
+.stats{display:flex;gap:28px;margin-top:24px;flex-wrap:wrap}
+.stats div b{font-family:Fraunces,serif;font-size:2rem;color:var(--bordo);display:block;line-height:1}
+.stats div span{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.step{background:var(--dark2);border-radius:18px;padding:26px;min-width:0}
+.step b{font-family:Fraunces,serif;color:var(--gold2);font-size:1.6rem}
+.step h3{margin:8px 0;font-family:Fraunces,serif}
+.step p{color:#c3d0dd;font-size:.94rem}
+.ig-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.ig-card{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:9/16;background:#081827;text-decoration:none;display:block;min-width:0}
+.ig-card img{width:100%;height:100%;object-fit:cover;display:block}
+.ig-meta{position:absolute;inset:auto 0 0 0;padding:44px 14px 14px;background:linear-gradient(transparent,rgba(4,14,24,.94));color:#fff}
+.ig-meta h3{font-size:.95rem;line-height:1.3}
+.ig-meta span{font-size:.75rem;opacity:.85;overflow-wrap:anywhere;display:block;margin-top:4px}
+.center{text-align:center;margin-top:30px}
+details{background:var(--paper);border-radius:14px;padding:18px 22px;margin-bottom:12px}
+summary{font-weight:800;cursor:pointer}
+details p{color:var(--muted);margin-top:8px}
+.contato{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:start}
+.contato p{color:#c3d0dd;margin-bottom:12px}
+footer{background:var(--dark);color:#93a7ba;padding:44px 0 110px;font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer b{color:var(--cream);font-family:Fraunces,serif}
+footer a{color:var(--gold2);text-decoration:none;overflow-wrap:anywhere}
+.wa-float{position:fixed;right:20px;bottom:20px;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;z-index:60;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+@media(max-width:760px){
+.menu{display:none}
+.grid,.steps{grid-template-columns:minmax(0,1fr)}
+.situ,.sobre,.contato{grid-template-columns:minmax(0,1fr)}
+.ig-grid{gap:8px}
+.ig-meta{padding:30px 8px 10px}
+.ig-meta h3{font-size:.72rem}
+.ig-meta span{font-size:.6rem}
+.hero{padding-top:110px}
+section{padding:56px 0}
+.brand{font-size:.95rem;min-width:0}
+.brand small{font-size:.55rem;letter-spacing:.14em}
+.nav .btn{padding:9px 13px;font-size:.82rem;flex:none}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<div class="brand">Thiago Cavalcante<small>Advocacia Criminal · OAB/AL 17.871</small></div>
+<nav class="menu"><a href="#areas">Áreas</a><a href="#sobre">Sobre</a><a href="#instagram">Instagram</a><a href="#contato">Contato</a></nav>
+<a class="btn" href="https://wa.me/5582993940161?text=Ol%C3%A1%2C%20Dr.%20Thiago.%20Preciso%20de%20ajuda%20com%20um%20caso%20criminal.">WhatsApp</a>
+</div></header>
+
+<div class="hero"><div class="wrap">
+<p class="kicker">Advocacia criminal · Maceió/AL</p>
+<h1>Liberdade não pode <em>esperar.</em></h1>
+<div class="chips"><span>Habeas Corpus</span><span>Prisões</span><span>Tribunal do Júri</span><span>Recursos</span></div>
+<a class="btn btn-wa" href="https://wa.me/5582993940161?text=Ol%C3%A1%2C%20Dr.%20Thiago.%20Preciso%20de%20ajuda%20com%20um%20caso%20criminal.">Falar com o Dr. Thiago</a>
+</div></div>
+<svg class="curve" viewBox="0 0 1440 56" preserveAspectRatio="none" style="background:var(--cream)"><path d="M0,0 L1440,0 L1440,10 C1080,56 360,56 0,10 Z" fill="#081827"/></svg>
+
+<section class="light" id="areas"><div class="wrap">
+<h2>Áreas de atuação</h2>
+<p class="lead">Defesa criminal com atuação em Maceió/AL e em todo o Brasil, do inquérito aos tribunais.</p>
+<div class="grid">
+<article class="card"><span class="num">01</span><h3>Habeas Corpus e Liberdade</h3><p>Pedido de liberdade quando a prisão é ilegal, desnecessária ou se arrasta sem justificativa.</p><ul><li>Prisão preventiva</li><li>Excesso de prazo</li><li>Revogação da prisão</li></ul><a href="https://wa.me/5582993940161">Consultar sobre este serviço</a></article>
+<article class="card"><span class="num">02</span><h3>Prisões e Custódia</h3><p>Atuação rápida do flagrante à audiência de custódia.</p><ul><li>Prisão em flagrante</li><li>Audiência de custódia</li><li>Liberdade provisória</li></ul><a href="https://wa.me/5582993940161">Consultar sobre este serviço</a></article>
+<article class="card"><span class="num">03</span><h3>Tribunal do Júri</h3><p>Defesa em casos de homicídio, com sustentação oral e preparação completa do plenário.</p><ul><li>Preparação para o júri</li><li>Sustentação oral</li><li>Recursos da pronúncia</li></ul><a href="https://wa.me/5582993940161">Consultar sobre este serviço</a></article>
+<article class="card"><span class="num">04</span><h3>Recursos e Revisão</h3><p>Mesmo após condenação definitiva, ainda podem existir caminhos para a liberdade.</p><ul><li>Apelação criminal</li><li>Recursos aos tribunais</li><li>Revisão criminal</li></ul><a href="https://wa.me/5582993940161">Consultar sobre este serviço</a></article>
+<article class="card"><span class="num">05</span><h3>Inquérito e Delegacia</h3><p>Acompanhamento desde a investigação, antes que o erro vire processo.</p><ul><li>Depoimentos</li><li>Direito ao silêncio</li><li>Defesa na investigação</li></ul><a href="https://wa.me/5582993940161">Consultar sobre este serviço</a></article>
+<article class="card"><span class="num">06</span><h3>Concursos Públicos</h3><p>Aprovado fora das vagas pode ter direito à nomeação quando há contratações temporárias para as mesmas funções.</p><ul><li>Direito à nomeação</li><li>Preterição de aprovados</li><li>Análise individualizada</li></ul><a href="https://wa.me/5582993940161">Consultar sobre este serviço</a></article>
+</div>
+</div></section>
+
+<section class="dark-sec"><div class="wrap">
+<h2>Quando procurar o Dr. Thiago</h2>
+<p class="lead">Situações em que cada hora conta para a defesa.</p>
+<div class="situ">
+<article class="card"><h3>Um familiar foi preso</h3><p>Flagrante, custódia e pedido de liberdade precisam de atuação imediata e técnica.</p></article>
+<article class="card"><h3>A prisão está demorando</h3><p>Se a defesa não deu causa à demora, o acusado não deve pagar por ela com a própria liberdade.</p></article>
+<article class="card"><h3>Você foi chamado na delegacia</h3><p>Antes de falar, peça um advogado. O silêncio é um direito de quem é investigado.</p></article>
+<article class="card"><h3>Já houve condenação</h3><p>Recurso e revisão criminal podem corrigir erro e apresentar prova nova.</p></article>
+</div>
+<div class="center"><a class="btn btn-wa" href="https://wa.me/5582993940161?text=Ol%C3%A1%2C%20Dr.%20Thiago.%20Preciso%20de%20ajuda%20urgente%20com%20um%20familiar%20preso.">Pedir ajuda agora</a></div>
+</div></section>
+<svg class="curve" viewBox="0 0 1440 56" preserveAspectRatio="none" style="background:var(--cream)"><path d="M0,0 L1440,0 L1440,10 C1080,56 360,56 0,10 Z" fill="#081827"/></svg>
+
+<section class="light" id="sobre"><div class="wrap sobre">
+<figure class="foto"><img src="thiago-foto-3x4.jpg" alt="Dr. Thiago Duarte Cavalcante"><figcaption><b>Thiago Duarte Cavalcante</b><br>OAB/AL 17.871 · Maceió/AL</figcaption></figure>
+<div>
+<h2>Sobre o Dr. Thiago Cavalcante</h2>
+<p>Advogado criminalista em Maceió/AL, com atuação em todo o Brasil. Ex-servidor público do Ministério Público do Estado de Alagoas e professor de Direito Penal e Constitucional.</p>
+<p>A experiência institucional e o ensino jurídico se somam à advocacia criminal: defesa técnica, sustentação oral nos tribunais e atenção às garantias de quem é investigado, preso ou condenado.</p>
+<p>Justiça, liberdade e dignidade humana orientam cada caso, com análise individualizada e sigilo.</p>
+</div>
+</div></section>
+
+<section class="dark-sec"><div class="wrap">
+<h2>Como funciona o atendimento</h2>
+<p class="lead">Sigilo e discrição em todas as informações.</p>
+<div class="steps">
+<div class="step"><b>1</b><h3>Você chama no WhatsApp</h3><p>Conte seu nome, cidade, um breve relato da situação e se existe alguém preso.</p></div>
+<div class="step"><b>2</b><h3>Análise do caso</h3><p>O Dr. Thiago estuda os fatos e as provas e explica os caminhos possíveis da defesa.</p></div>
+<div class="step"><b>3</b><h3>Defesa em ação</h3><p>Atuação na delegacia, na custódia, no processo, no júri e nos recursos.</p></div>
+</div>
+</div></section>
+<svg class="curve" viewBox="0 0 1440 56" preserveAspectRatio="none" style="background:var(--cream)"><path d="M0,0 L1440,0 L1440,10 C1080,56 360,56 0,10 Z" fill="#081827"/></svg>
+
+<section class="light" id="instagram"><div class="wrap">
+<h2>Acompanhe no Instagram</h2>
+<p class="lead">Conteúdo sobre defesa criminal, liberdade e direitos de quem é investigado ou preso.</p>
+<div class="ig-grid">
+<a class="ig-card" href="https://www.instagram.com/p/Dgd1ptPkVeH/"><img src="ig-1.jpg" alt="Concurso público de Penedo"><div class="ig-meta"><h3>Concurso de Penedo: aprovado, mas não convocado?</h3><span>@thiagocavalcanteadv · 02/12/2026</span></div></a>
+<a class="ig-card" href="https://www.instagram.com/p/De0jTE5EQOi/"><img src="ig-2.jpg" alt="Trajetória no Ministério Público de Alagoas"><div class="ig-meta"><h3>Minha passagem pelo Ministério Público de Alagoas</h3><span>@thiagocavalcanteadv · 22/10/2026</span></div></a>
+<a class="ig-card" href="https://www.instagram.com/p/DWUtwX2kSTK/"><img src="ig-3.jpg" alt="Estratégia na defesa criminal"><div class="ig-meta"><h3>No processo, vence quem sabe onde, quando e como agir</h3><span>@thiagocavalcanteadv · 25/03/2026</span></div></a>
+</div>
+<div class="center"><a class="btn" href="https://www.instagram.com/thiagocavalcanteadv/">Seguir no Instagram</a></div>
+</div></section>
+
+<section class="light" style="padding-top:0"><div class="wrap">
+<h2>Perguntas frequentes</h2>
+<details><summary>Um familiar foi preso. O que fazer primeiro?</summary><p>Chame no WhatsApp com nome, cidade e um breve relato. A audiência de custódia acontece rápido e a defesa precisa estar preparada.</p></details>
+<details><summary>A prisão preventiva está demorando. Dá para pedir liberdade?</summary><p>Sim. Demora sem justificativa e prisão desnecessária podem ser questionadas por habeas corpus e pedido de revogação.</p></details>
+<details><summary>Já houve condenação definitiva. Ainda há o que fazer?</summary><p>Dependendo do caso, sim: revisão criminal e outros instrumentos existem mesmo após o trânsito em julgado.</p></details>
+<details><summary>Atende fora de Maceió?</summary><p>Sim. A base é em Maceió/AL, com atuação em todo o Brasil.</p></details>
+</div></section>
+
+<section class="dark-sec" id="contato"><div class="wrap contato">
+<div>
+<h2>Fale com o Dr. Thiago</h2>
+<p>Maceió/AL, atuação em todo o Brasil.</p>
+<p>Atendimento pelo WhatsApp, com sigilo e discrição.</p>
+</div>
+<div>
+<p><strong style="color:var(--cream)">WhatsApp</strong><br>+55 82 99394-0161</p>
+<p><strong style="color:var(--cream)">Instagram</strong><br>@thiagocavalcanteadv</p>
+<a class="btn btn-wa" href="https://wa.me/5582993940161?text=Ol%C3%A1%2C%20Dr.%20Thiago.%20Preciso%20de%20ajuda%20com%20um%20caso%20criminal.">Chamar no WhatsApp</a>
+</div>
+</div></section>
+
+<footer><div class="wrap">
+<div><b>Thiago Duarte Cavalcante</b><br>Advocacia Criminal · OAB/AL 17.871 · Maceió/AL</div>
+<div><a href="#areas">Áreas</a> · <a href="#sobre">Sobre</a> · <a href="#instagram">Instagram</a> · <a href="#contato">Contato</a><br><a href="https://www.instagram.com/thiagocavalcanteadv/">@thiagocavalcanteadv</a></div>
+</div></footer>
+
+<a class="wa-float" href="https://wa.me/5582993940161" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+</body>
+</html>
